@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontanería y Albañilería Gregorio Claveras | Zaragoza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .legal-content {
+            display: none;
+        }
+
+        .active-view {
+            display: block !important;
+        }
+
+        .bg-primary { background-color: #1e40af; }
+        .text-primary { color: #1e40af; }
+        .border-primary { border-color: #1e40af; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navegación -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-faucet-drip text-primary text-2xl"></i>
+                <span class="font-bold text-xl tracking-tight uppercase">Gregorio Claveras</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" onclick="showMainContent()" class="hover:text-primary transition">Inicio</a>
+                <a href="#servicios" onclick="showMainContent()" class="hover:text-primary transition">Servicios</a>
+                <a href="#contacto" onclick="showMainContent()" class="hover:text-primary transition">Contacto</a>
+                <a href="tel:976737129" class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                    <i class="fa-solid fa-phone mr-2"></i>976 73 71 29
+                </a>
+            </div>
+            <!-- Mobile Menu Icon -->
+            <div class="md:hidden">
+                <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section id="inicio" class="relative bg-blue-900 text-white py-20 overflow-hidden">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center relative z-10">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <span class="bg-blue-500 text-xs font-bold uppercase px-3 py-1 rounded-full mb-4 inline-block">Servicio 24 Horas en Zaragoza</span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Fontanería y Albañilería de Confianza</h1>
+                    <p class="text-lg mb-8 text-blue-100">Soluciones rápidas y profesionales para tu hogar o negocio. Más de 30 años de experiencia avalan nuestro compromiso con la calidad.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contacto" class="bg-white text-primary font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-blue-50 transition">Presupuesto Gratis</a>
+                        <a href="tel:976737129" class="border-2 border-white text-white font-bold px-8 py-4 rounded-xl hover:bg-white hover:text-primary transition">Llamar Ahora</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur-sm border border-white/20">
+                        <div class="flex items-center mb-4">
+                            <div class="flex text-yellow-400 mr-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                            <span class="text-white font-semibold">3.5/5 (4 Reseñas)</span>
+                        </div>
+                        <p class="italic text-blue-50">"Atención rápida y eficaz en Zaragoza. Gregorio es un gran profesional que sabe resolver cualquier imprevisto de albañilería o fontanería."</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Abstract background shape -->
+            <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-96 h-96 bg-blue-500 rounded-full blur-3xl opacity-20"></div>
+        </section>
+
+        <!-- Stats Bar -->
+        <div class="bg-white py-8 shadow-sm">
+            <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center">
+                    <i class="fa-solid fa-clock text-primary text-3xl mb-2"></i>
+                    <h3 class="font-bold text-xl">Disponible 24h</h3>
+                    <p class="text-gray-500">Urgencias en toda Zaragoza</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fa-solid fa-location-dot text-primary text-3xl mb-2"></i>
+                    <h3 class="font-bold text-xl">Ubicación Estratégica</h3>
+                    <p class="text-gray-500">Edificio Rey Fernando, Actur</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fa-solid fa-shield-check text-primary text-3xl mb-2"></i>
+                    <h3 class="font-bold text-xl">Garantía Total</h3>
+                    <p class="text-gray-500">Trabajos con materiales de alta calidad</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Servicios -->
+        <section id="servicios" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">¿En qué podemos ayudarte?</h2>
+                    <div class="w-20 h-1.5 bg-primary mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Servicio 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-primary">
+                        <i class="fa-solid fa-pipe-valve text-4xl text-primary mb-6 block"></i>
+                        <h3 class="text-xl font-bold mb-4">Fontanería General</h3>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Reparación de fugas</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Desatascos de tuberías</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Instalación de grifería</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Calentadores y calderas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Servicio 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-orange-500">
+                        <i class="fa-solid fa-trowel-bricks text-4xl text-orange-500 mb-6 block"></i>
+                        <h3 class="text-xl font-bold mb-4">Albañilería</h3>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Reformas de baños y cocinas</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Alicatados y solados</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Tabiquería y reparaciones</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Fachadas y humedades</li>
+                        </ul>
+                    </div>
+
+                    <!-- Servicio 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border-t-4 border-blue-400">
+                        <i class="fa-solid fa-bolt text-4xl text-blue-400 mb-6 block"></i>
+                        <h3 class="text-xl font-bold mb-4">Mantenimiento</h3>
+                        <ul class="text-gray-600 space-y-2">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Comunidades de vecinos</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Mantenimiento preventivo</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Reparaciones del hogar</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Servicios 24h</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Información y Contacto -->
+        <section id="contacto" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row gap-12">
+                    <!-- Datos de Contacto -->
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl font-bold mb-8 italic">Contacto Directo</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4 text-primary">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Dirección</h4>
+                                    <p class="text-gray-600">EDIFICIO REY FERNANDO-3, C. de Antonio Saura, 4<br>50018 Zaragoza, España</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4 text-primary">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Teléfono</h4>
+                                    <p class="text-gray-600 text-xl font-semibold">976 73 71 29</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4 text-primary">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">Horario</h4>
+                                    <p class="text-green-600 font-bold">Abierto 24 horas</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mapa Placeholder -->
+                        <div class="mt-8 rounded-2xl overflow-hidden shadow-inner h-64 bg-gray-200 flex items-center justify-center text-gray-500">
+                           <div class="text-center">
+                               <i class="fa-solid fa-map-location-dot text-5xl mb-3"></i>
+                               <p>Mapa de Zaragoza - Zona Actur</p>
+                               <a href="https://www.google.com/maps/search/?api=1&query=Calle+Antonio+Saura+4+Zaragoza" target="_blank" class="text-primary font-bold underline">Ver en Google Maps</a>
+                           </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario -->
+                    <div class="lg:w-1/2 bg-gray-50 p-8 rounded-3xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6">Solicita presupuesto</h3>
+                        <form onsubmit="event.preventDefault(); alert('Mensaje enviado con éxito. Gregorio contactará con usted lo antes posible.');" class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Nombre completo</label>
+                                <input type="text" placeholder="Tu nombre" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary outline-none transition" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Teléfono de contacto</label>
+                                <input type="tel" placeholder="Tu número de teléfono" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary outline-none transition" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Tipo de trabajo</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary outline-none transition">
+                                    <option>Fontanería</option>
+                                    <option>Albañilería</option>
+                                    <option>Urgencia 24h</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Mensaje o consulta</label>
+                                <textarea rows="4" placeholder="Describe brevemente lo que necesitas..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary outline-none transition"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg hover:bg-blue-700 transition transform hover:-translate-y-1">
+                                Enviar Solicitud
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Páginas Legales (Hidden by default) -->
+    <div id="legal-container" class="container mx-auto px-4 py-20 max-w-4xl legal-content">
+        <button onclick="showMainContent()" class="mb-8 text-primary font-bold flex items-center">
+            <i class="fa-solid fa-arrow-left mr-2"></i> Volver al inicio
+        </button>
+        
+        <div id="legal-aviso" class="legal-section hidden">
+            <h1 class="text-3xl font-bold mb-6">Aviso Legal</h1>
+            <div class="prose prose-blue text-gray-700 space-y-4">
+                <p><strong>Titular de la actividad:</strong> Gregorio Claveras</p>
+                <p><strong>Ubicación:</strong> C. de Antonio Saura, 4, 50018 Zaragoza</p>
+                <p><strong>Teléfono:</strong> 976 73 71 29</p>
+                <p>El acceso y uso de este sitio web atribuye la condición de usuario e implica la aceptación total de las condiciones aquí expuestas. El contenido de esta web tiene carácter informativo sobre los servicios profesionales de fontanería y albañilería prestados por Gregorio Claveras.</p>
+                <p>La propiedad intelectual de los contenidos de esta web pertenece a Gregorio Claveras. Queda prohibida la reproducción total o parcial sin autorización expresa.</p>
+            </div>
+        </div>
+
+        <div id="legal-privacidad" class="legal-section hidden">
+            <h1 class="text-3xl font-bold mb-6">Política de Privacidad</h1>
+            <div class="prose prose-blue text-gray-700 space-y-4">
+                <h3 class="font-bold text-xl">¿Quién es el responsable del tratamiento?</h3>
+                <p>Gregorio Claveras es el responsable de los datos personales que usted facilite a través del formulario de contacto.</p>
+                <h3 class="font-bold text-xl">Finalidad</h3>
+                <p>Los datos se recogen exclusivamente con la finalidad de gestionar su solicitud de presupuesto o consulta sobre nuestros servicios de fontanería y albañilería.</p>
+                <h3 class="font-bold text-xl">Legitimación</h3>
+                <p>La base legal para el tratamiento es el consentimiento del usuario al enviar el formulario.</p>
+                <h3 class="font-bold text-xl">Derechos</h3>
+                <p>Usted puede ejercer sus derechos de acceso, rectificación, supresión y portabilidad contactando directamente por teléfono o en nuestra oficina física en Zaragoza.</p>
+            </div>
+        </div>
+
+        <div id="legal-cookies" class="legal-section hidden">
+            <h1 class="text-3xl font-bold mb-6">Política de Cookies</h1>
+            <div class="prose prose-blue text-gray-700 space-y-4">
+                <p>Este sitio web utiliza cookies técnicas necesarias para el correcto funcionamiento de la página y para mejorar la experiencia del usuario.</p>
+                <h3 class="font-bold text-xl">¿Qué son las cookies?</h3>
+                <p>Una cookie es un pequeño archivo que se almacena en su navegador. No contienen virus ni dañan su equipo.</p>
+                <h3 class="font-bold text-xl">Tipos de cookies que usamos</h3>
+                <ul class="list-disc pl-6">
+                    <li><strong>Cookies Técnicas:</strong> Esenciales para navegar por la web.</li>
+                    <li><strong>Cookies Analíticas:</strong> Para entender cómo llegan los usuarios a nuestra web (proporcionadas por terceros como Google Maps).</li>
+                </ul>
+                <p>Usted puede configurar su navegador para bloquear estas cookies, aunque algunas partes de la web podrían dejar de funcionar correctamente.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fa-solid fa-faucet-drip text-blue-400 text-2xl"></i>
+                        <span class="font-bold text-xl tracking-tight uppercase">Gregorio Claveras</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm">Servicio profesional de fontanería y albañilería en Zaragoza. Urgencias y reformas con garantía de calidad.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://www.google.com/maps/place/Fontanería+y+albañilería+Gregorio+Claveras/@41.677579,-0.892305,15z" target="_blank" class="hover:text-blue-400 text-2xl transition">
+                        <i class="fa-brands fa-google"></i>
+                    </a>
+                    <a href="tel:976737129" class="hover:text-blue-400 text-2xl transition">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <hr class="border-gray-800 mb-8">
+            
+            <div class="flex flex-wrap justify-center md:justify-between text-sm text-gray-500 gap-4">
+                <p>&copy; 2024 Fontanería y Albañilería Gregorio Claveras. Todos los derechos reservados.</p>
+                <div class="flex space-x-4">
+                    <button onclick="showLegal('legal-aviso')" class="hover:text-white transition">Aviso Legal</button>
+                    <button onclick="showLegal('legal-privacidad')" class="hover:text-white transition">Privacidad</button>
+                    <button onclick="showLegal('legal-cookies')" class="hover:text-white transition">Cookies</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Banner de Cookies (1ª Capa) -->
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 shadow-2xl z-[60] flex flex-col md:flex-row items-center justify-between">
+        <div class="text-sm text-gray-600 mb-4 md:mb-0 md:mr-8">
+            <p>Utilizamos cookies propias y de terceros para mejorar su experiencia. Al continuar navegando, acepta nuestra <button onclick="showLegal('legal-cookies')" class="text-primary underline">política de cookies</button>.</p>
+        </div>
+        <div class="flex space-x-3 shrink-0">
+            <button onclick="closeCookies()" class="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-bold hover:bg-gray-300 transition">Configurar</button>
+            <button onclick="closeCookies()" class="bg-primary text-white px-6 py-2 rounded-lg text-sm font-bold hover:bg-blue-700 transition">Aceptar todas</button>
+        </div>
+    </div>
+
+    <script>
+        function showLegal(sectionId) {
+            document.getElementById('main-content').classList.add('hidden');
+            document.getElementById('legal-container').classList.add('active-view');
+            
+            // Hide all sections first
+            document.querySelectorAll('.legal-section').forEach(s => s.classList.add('hidden'));
+            // Show target section
+            document.getElementById(sectionId).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function showMainContent() {
+            document.getElementById('main-content').classList.remove('hidden');
+            document.getElementById('legal-container').classList.remove('active-view');
+        }
+
+        function closeCookies() {
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+        
+        // Mobile simple menu toggle (could be improved with a real drawer)
+        document.querySelector('.fa-bars').addEventListener('click', () => {
+            alert('En una web real, aquí se abriría un menú lateral. Llame al 976 73 71 29 para asistencia inmediata.');
+        });
+    </script>
+</body>
+</html>
